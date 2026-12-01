@@ -1,8 +1,8 @@
 cask "xpra" do
   arch arm: "arm64"
 
-  version "7.0,0"
-  sha256 arm: "44429e46ff8db7c9baee90536291f59b247e4bd0ed663b2d5fff1aa76df13c91"
+  version "7.0.1,0"
+  sha256 arm: "72a84d6dabedec10278ad5455ff011fcd5af6093fc91b7c9bcc7c499ccd43f4c"
 
   revision_suffix = version.csv.second.present? ? "-r#{version.csv.second}" : ""
   url "https://xpra.org/dists/MacOS/#{arch}/Xpra-#{arch}-#{version.csv.first}#{revision_suffix}.dmg"
