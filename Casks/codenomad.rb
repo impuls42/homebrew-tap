@@ -1,9 +1,9 @@
 cask "codenomad" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.0"
-  sha256 arm:   "202f09c676181cdd7140d02e4f85a7b5d13960dfdce40edaf134542ccd325e2e",
-         intel: "8ac374d77c0a951fbc13f05fd653121c0230e1dab7bf223f0f8fbd9eb76fff91"
+  version "1.2.1"
+  sha256 arm:   "1228fa6e3cddbfb7e56b36403f5afbd4b9473f397b3bec97e161376d6283d0e6",
+         intel: "8a5363e84ce98bb0cba6797060ad6b1fba1412627ef01702214ceee22b4ff88a"
 
   url "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v#{version}/CodeNomad-Electron-macos-#{arch}-#{version}.zip"
   name "CodeNomad"
