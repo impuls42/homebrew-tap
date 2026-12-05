@@ -1,9 +1,9 @@
 cask "codenomad-tauri" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.0"
-  sha256 arm:   "7c79d973340d94c2070560e10e44ab2972b39314ae5ca75ceac3925c606727de",
-         intel: "41ba82c74f14130ed381ed1b3a132612e504c6a15b4c0e678c1ae760f230869d"
+  version "1.3.0"
+  sha256 arm:   "32cdeb7a108d384313cdeb7ebe33f3e997ac65905286db31a0dead430fb17203",
+         intel: "f96d26557e16e614c6e220f4529d10ea5f375c9a0095aacec08c1c6a777f5a6a"
 
   url "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v#{version}/CodeNomad-Tauri-macos-#{arch}-#{version}.zip"
   name "CodeNomad Tauri"
