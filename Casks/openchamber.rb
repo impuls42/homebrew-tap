@@ -1,9 +1,9 @@
 cask "openchamber" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.9.1"
-  sha256 arm:   "ae0b47216accf992acf0e418ac28916aacdc7b13698fd23415b10eee7b5b0440",
-         intel: "adc3a9d846167c3fc456f433fbb3c2993c7c78048ea2a4fd8f502c1af5a1de32"
+  version "2.10.0"
+  sha256 arm:   "37354708007d21e1bf8a1ec8ddeb75a93be93f50505590d65f2883a308d0b0c6",
+         intel: "e138ace0c619e1d52ddd3ecc00e9f3605c48a1831a5541c956d935876773bfe9"
 
   url "https://github.com/openchamber/openchamber/releases/download/v#{version}/OpenChamber-#{version}-mac-#{arch}.dmg"
   name "OpenChamber"
